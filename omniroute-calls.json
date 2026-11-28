@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 149,
-      "calls_60m": 28,
+      "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-11-28T17:03:15.532Z",
       "last_model": "gpt-6-luna",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-11-28T18:05:12.922Z"
+  "produced_at": "2026-11-28T18:05:17.108Z"
 }
