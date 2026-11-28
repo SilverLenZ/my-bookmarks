@@ -2,7 +2,7 @@
   "combos": {
     "maat-main": {
       "calls_15m": 0,
-      "calls_24h": 191,
+      "calls_24h": 176,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-11-28T19:47:44.510Z",
@@ -11,7 +11,7 @@
     },
     "thoth-main": {
       "calls_15m": 0,
-      "calls_24h": 202,
+      "calls_24h": 188,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-11-28T20:05:00.690Z",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-11-28T22:45:14.028Z"
+  "produced_at": "2026-11-28T22:50:10.314Z"
 }
