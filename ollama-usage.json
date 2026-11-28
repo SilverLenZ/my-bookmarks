@@ -31,10 +31,10 @@
       },
       {
         "label": "Weekly limit",
-        "used_pct": 22
+        "used_pct": 0
       }
     ],
-    "checked_at": "2026-11-28T13:53:07Z",
+    "checked_at": "2026-11-28T14:53:35Z",
     "status": "ok",
     "scope": "Codex, Work, agents & Excel - not chats"
   },
@@ -67,7 +67,7 @@
         "used_pct": 56
       }
     ],
-    "checked_at": "2026-11-28T12:37:46.963915Z",
+    "checked_at": "2026-11-28T15:37:57.147254Z",
     "status": "ok",
     "scope": "Go plan - one pool across all clients"
   }
