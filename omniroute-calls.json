@@ -21,12 +21,12 @@
     "zumbrel-main": {
       "calls_15m": 3,
       "calls_24h": 325,
-      "calls_60m": 14,
-      "errors_60m": 1,
+      "calls_60m": 3,
+      "errors_60m": 0,
       "last_call_at": "2026-11-28T20:16:20.777Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-11-28T20:20:13.014Z"
+  "produced_at": "2026-11-28T20:25:13.890Z"
 }
