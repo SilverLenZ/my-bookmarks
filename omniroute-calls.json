@@ -1,7 +1,7 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 34,
+      "calls_15m": 0,
       "calls_24h": 198,
       "calls_60m": 34,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-11-29T00:20:12.904Z"
+  "produced_at": "2026-11-29T00:20:13.383Z"
 }
