@@ -2,8 +2,8 @@
   "combos": {
     "maat-main": {
       "calls_15m": 0,
-      "calls_24h": 173,
-      "calls_60m": 9,
+      "calls_24h": 166,
+      "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-11-29T08:02:20.943Z",
       "last_model": "gpt-6-luna",
@@ -11,7 +11,7 @@
     },
     "thoth-main": {
       "calls_15m": 0,
-      "calls_24h": 49,
+      "calls_24h": 44,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-11-28T20:05:00.690Z",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-11-29T09:05:12.996Z"
+  "produced_at": "2026-11-29T09:05:13.321Z"
 }
