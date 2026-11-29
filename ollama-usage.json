@@ -27,14 +27,14 @@
     "metrics": [
       {
         "label": "5-hour limit",
-        "used_pct": 0
+        "used_pct": 13
       },
       {
         "label": "Weekly limit",
-        "used_pct": 6
+        "used_pct": 8
       }
     ],
-    "checked_at": "2026-11-29T19:06:34Z",
+    "checked_at": "2026-11-29T20:07:05Z",
     "status": "ok",
     "scope": "Codex, Work, agents & Excel - not chats"
   },
