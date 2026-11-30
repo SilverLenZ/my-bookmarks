@@ -21,12 +21,12 @@
     "zumbrel-main": {
       "calls_15m": 12,
       "calls_24h": 169,
-      "calls_60m": 31,
+      "calls_60m": 29,
       "errors_60m": 0,
       "last_call_at": "2026-11-30T15:09:31.772Z",
       "last_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "provider": "kilo-gateway"
     }
   },
-  "produced_at": "2026-11-30T15:15:04.058Z"
+  "produced_at": "2026-11-30T15:15:31.951Z"
 }
