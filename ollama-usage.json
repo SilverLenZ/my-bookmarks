@@ -56,18 +56,18 @@
     "metrics": [
       {
         "label": "Session limit",
-        "used_pct": 5
+        "used_pct": 9
       },
       {
         "label": "Weekly limit",
-        "used_pct": 3
+        "used_pct": 4
       },
       {
         "label": "Monthly limit",
-        "used_pct": 58
+        "used_pct": 59
       }
     ],
-    "checked_at": "2026-11-30T18:43:21.312856Z",
+    "checked_at": "2026-11-30T19:43:34.178953Z",
     "status": "ok",
     "scope": "Go plan - one pool across all clients"
   }
