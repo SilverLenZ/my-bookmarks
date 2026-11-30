@@ -1,9 +1,9 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 10,
+      "calls_15m": 0,
       "calls_24h": 122,
-      "calls_60m": 18,
+      "calls_60m": 10,
       "errors_60m": 0,
       "last_call_at": "2026-11-30T04:17:14.965Z",
       "last_model": "gpt-6.2-astra",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-11-30T04:30:32.013Z"
+  "produced_at": "2026-11-30T04:35:08.869Z"
 }
