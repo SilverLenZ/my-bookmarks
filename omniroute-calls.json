@@ -1,16 +1,16 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
-      "calls_24h": 112,
-      "calls_60m": 8,
+      "calls_15m": 10,
+      "calls_24h": 122,
+      "calls_60m": 18,
       "errors_60m": 0,
-      "last_call_at": "2026-11-30T03:31:54.105Z",
+      "last_call_at": "2026-11-30T04:17:14.965Z",
       "last_model": "gpt-6.2-astra",
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 8,
+      "calls_15m": 0,
       "calls_24h": 65,
       "calls_60m": 8,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-11-30T04:15:32.005Z"
+  "produced_at": "2026-11-30T04:20:11.900Z"
 }
