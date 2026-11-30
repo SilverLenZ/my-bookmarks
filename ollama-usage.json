@@ -27,14 +27,14 @@
     "metrics": [
       {
         "label": "5-hour limit",
-        "used_pct": 57
+        "used_pct": 0
       },
       {
         "label": "Weekly limit",
         "used_pct": 27
       }
     ],
-    "checked_at": "2026-11-30T13:15:21Z",
+    "checked_at": "2026-11-30T14:15:40Z",
     "status": "ok",
     "scope": "Codex, Work, agents & Excel - not chats"
   },
@@ -56,7 +56,7 @@
     "metrics": [
       {
         "label": "Session limit",
-        "used_pct": 0
+        "used_pct": 1
       },
       {
         "label": "Weekly limit",
@@ -67,7 +67,7 @@
         "used_pct": 57
       }
     ],
-    "checked_at": "2026-11-30T12:43:09.212671Z",
+    "checked_at": "2026-11-30T14:43:28.051129Z",
     "status": "ok",
     "scope": "Go plan - one pool across all clients"
   }
