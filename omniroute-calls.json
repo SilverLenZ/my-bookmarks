@@ -19,14 +19,14 @@
       "provider": "ollama-cloud"
     },
     "zumbrel-main": {
-      "calls_15m": 24,
-      "calls_24h": 205,
-      "calls_60m": 48,
+      "calls_15m": 39,
+      "calls_24h": 221,
+      "calls_60m": 54,
       "errors_60m": 0,
-      "last_call_at": "2026-11-30T16:00:29.398Z",
-      "last_model": "deepseek-v4.1-flash",
-      "provider": "opencode-go"
+      "last_call_at": "2026-11-30T16:04:28.273Z",
+      "last_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "provider": "kilo-gateway"
     }
   },
-  "produced_at": "2026-11-30T16:05:11.303Z"
+  "produced_at": "2026-11-30T16:05:32.473Z"
 }
