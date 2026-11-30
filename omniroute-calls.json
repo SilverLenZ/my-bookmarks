@@ -19,14 +19,14 @@
       "provider": "ollama-cloud"
     },
     "zumbrel-main": {
-      "calls_15m": 1,
-      "calls_24h": 182,
-      "calls_60m": 25,
+      "calls_15m": 4,
+      "calls_24h": 185,
+      "calls_60m": 28,
       "errors_60m": 0,
-      "last_call_at": "2026-11-30T15:50:05.414Z",
+      "last_call_at": "2026-11-30T15:55:24.982Z",
       "last_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "provider": "kilo-gateway"
     }
   },
-  "produced_at": "2026-11-30T15:55:11.895Z"
+  "produced_at": "2026-11-30T15:55:32.508Z"
 }
