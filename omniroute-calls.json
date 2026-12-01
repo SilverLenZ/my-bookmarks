@@ -10,11 +10,11 @@
       "provider": "opencode-go"
     },
     "thoth-main": {
-      "calls_15m": 0,
-      "calls_24h": 617,
-      "calls_60m": 0,
+      "calls_15m": 1,
+      "calls_24h": 618,
+      "calls_60m": 1,
       "errors_60m": 0,
-      "last_call_at": "2026-12-01T17:13:30.859Z",
+      "last_call_at": "2026-12-01T19:40:14.598Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-01T19:35:31.952Z"
+  "produced_at": "2026-12-01T19:40:22.071Z"
 }
