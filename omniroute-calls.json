@@ -10,7 +10,7 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 17,
+      "calls_15m": 3,
       "calls_24h": 518,
       "calls_60m": 113,
       "errors_60m": 2,
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-01T15:00:32.017Z"
+  "produced_at": "2026-12-01T15:05:01.997Z"
 }
