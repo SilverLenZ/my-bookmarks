@@ -1,7 +1,7 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 20,
+      "calls_15m": 0,
       "calls_24h": 222,
       "calls_60m": 20,
       "errors_60m": 0,
@@ -10,9 +10,9 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 86,
+      "calls_15m": 54,
       "calls_24h": 269,
-      "calls_60m": 128,
+      "calls_60m": 121,
       "errors_60m": 0,
       "last_call_at": "2026-12-01T04:27:16.772Z",
       "last_model": "deepseek-v4.1-flash",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-01T04:30:32.107Z"
+  "produced_at": "2026-12-01T04:35:17.614Z"
 }
