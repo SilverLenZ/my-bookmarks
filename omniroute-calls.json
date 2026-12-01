@@ -1,13 +1,13 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
-      "calls_24h": 289,
-      "calls_60m": 0,
-      "errors_60m": 0,
-      "last_call_at": "2026-12-01T15:16:48.279Z",
-      "last_model": "gpt-6-luna",
-      "provider": "codex"
+      "calls_15m": 34,
+      "calls_24h": 323,
+      "calls_60m": 34,
+      "errors_60m": 1,
+      "last_call_at": "2026-12-01T19:19:15.350Z",
+      "last_model": "deepseek-v4.1-flash",
+      "provider": "opencode-go"
     },
     "thoth-main": {
       "calls_15m": 0,
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-01T19:15:31.996Z"
+  "produced_at": "2026-12-01T19:20:14.860Z"
 }
