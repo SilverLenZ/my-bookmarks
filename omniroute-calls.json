@@ -20,7 +20,7 @@
     },
     "zumbrel-main": {
       "calls_15m": 0,
-      "calls_24h": 207,
+      "calls_24h": 198,
       "calls_60m": 17,
       "errors_60m": 4,
       "last_call_at": "2026-12-01T16:16:25.165Z",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-01T16:40:21.898Z"
+  "produced_at": "2026-12-01T16:40:31.992Z"
 }
