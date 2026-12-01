@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 3,
       "calls_24h": 537,
-      "calls_60m": 22,
+      "calls_60m": 19,
       "errors_60m": 0,
       "last_call_at": "2026-12-01T15:49:04.584Z",
       "last_model": "deepseek-v4.1-flash",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-01T15:50:32.019Z"
+  "produced_at": "2026-12-01T15:55:11.878Z"
 }
