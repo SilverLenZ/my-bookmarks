@@ -1,7 +1,7 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 28,
+      "calls_15m": 0,
       "calls_24h": 329,
       "calls_60m": 28,
       "errors_60m": 0,
@@ -10,11 +10,11 @@
       "provider": "opencode-go"
     },
     "thoth-main": {
-      "calls_15m": 18,
-      "calls_24h": 718,
-      "calls_60m": 34,
+      "calls_15m": 21,
+      "calls_24h": 721,
+      "calls_60m": 37,
       "errors_60m": 0,
-      "last_call_at": "2026-12-01T23:24:57.335Z",
+      "last_call_at": "2026-12-01T23:32:53.181Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-01T23:30:31.964Z"
+  "produced_at": "2026-12-01T23:35:21.912Z"
 }
