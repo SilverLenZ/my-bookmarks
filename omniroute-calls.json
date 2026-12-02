@@ -1,13 +1,13 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
-      "calls_24h": 118,
-      "calls_60m": 0,
+      "calls_15m": 12,
+      "calls_24h": 130,
+      "calls_60m": 12,
       "errors_60m": 0,
-      "last_call_at": "2026-12-02T17:36:03.047Z",
-      "last_model": "qwen3.7-plus",
-      "provider": "opencode-go"
+      "last_call_at": "2026-12-02T21:46:50.661Z",
+      "last_model": "gpt-6-luna",
+      "provider": "codex"
     },
     "thoth-main": {
       "calls_15m": 0,
@@ -28,5 +28,5 @@
       "provider": "zumbrel-umbrel"
     }
   },
-  "produced_at": "2026-12-02T21:45:32.781Z"
+  "produced_at": "2026-12-02T21:50:20.660Z"
 }
