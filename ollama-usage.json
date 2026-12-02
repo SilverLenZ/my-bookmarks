@@ -85,5 +85,28 @@
     "checked_at": "2026-12-02T14:23:25Z",
     "status": "ok",
     "scope": "Gemini app plan limit - not Antigravity"
+  },
+  "antigravity": {
+    "metrics": [
+      {
+        "label": "Gemini 5-hour limit",
+        "used_pct": 100
+      },
+      {
+        "label": "Gemini weekly limit",
+        "used_pct": 26.8
+      },
+      {
+        "label": "Claude & GPT 5-hour",
+        "used_pct": 0
+      },
+      {
+        "label": "Claude & GPT weekly",
+        "used_pct": 0
+      }
+    ],
+    "checked_at": "2026-12-02T16:48:25Z",
+    "status": "ok",
+    "scope": "Manual relay from MausBot"
   }
 }
