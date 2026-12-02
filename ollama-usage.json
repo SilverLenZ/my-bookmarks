@@ -34,7 +34,7 @@
         "used_pct": 16
       }
     ],
-    "checked_at": "2026-12-02T01:31:53Z",
+    "checked_at": "2026-12-02T02:32:09Z",
     "status": "ok",
     "scope": "Codex, Work, agents & Excel - not chats"
   },
@@ -56,7 +56,7 @@
     "metrics": [
       {
         "label": "Session limit",
-        "used_pct": 0
+        "used_pct": 1
       },
       {
         "label": "Weekly limit",
@@ -67,7 +67,7 @@
         "used_pct": 63
       }
     ],
-    "checked_at": "2026-12-02T01:47:15.269404Z",
+    "checked_at": "2026-12-02T02:47:18.172383Z",
     "status": "ok",
     "scope": "Go plan - one pool across all clients"
   }
