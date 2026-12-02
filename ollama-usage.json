@@ -70,5 +70,20 @@
     "checked_at": "2026-12-02T13:48:30.198480Z",
     "status": "ok",
     "scope": "Go plan - one pool across all clients"
+  },
+  "gemini": {
+    "metrics": [
+      {
+        "label": "Current usage",
+        "used_pct": 0
+      },
+      {
+        "label": "Weekly limit",
+        "used_pct": 6
+      }
+    ],
+    "checked_at": "2026-12-02T14:23:25Z",
+    "status": "ok",
+    "scope": "Gemini Pro plan limits"
   }
 }
