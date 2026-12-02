@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 141,
-      "calls_60m": 5,
+      "calls_60m": 4,
       "errors_60m": 0,
       "last_call_at": "2026-12-02T13:59:45.320Z",
       "last_model": "qwen3.7-plus",
@@ -11,7 +11,7 @@
     },
     "thoth-main": {
       "calls_15m": 0,
-      "calls_24h": 544,
+      "calls_24h": 500,
       "calls_60m": 9,
       "errors_60m": 0,
       "last_call_at": "2026-12-02T14:16:07.231Z",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-02T14:35:32.025Z"
+  "produced_at": "2026-12-02T14:40:11.926Z"
 }
