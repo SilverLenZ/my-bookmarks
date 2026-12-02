@@ -19,7 +19,7 @@
       "provider": "ollama-cloud"
     },
     "zumbrel-main": {
-      "calls_15m": 3,
+      "calls_15m": 0,
       "calls_24h": 305,
       "calls_60m": 35,
       "errors_60m": 4,
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-02T05:40:06.672Z"
+  "produced_at": "2026-12-02T05:40:32.171Z"
 }
