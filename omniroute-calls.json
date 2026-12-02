@@ -2,7 +2,7 @@
   "combos": {
     "maat-main": {
       "calls_15m": 0,
-      "calls_24h": 141,
+      "calls_24h": 132,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-02T13:59:45.320Z",
@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 0,
       "calls_24h": 472,
-      "calls_60m": 8,
+      "calls_60m": 2,
       "errors_60m": 0,
       "last_call_at": "2026-12-02T14:46:32.601Z",
       "last_model": "deepseek-v4.1-flash",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-02T15:15:32.175Z"
+  "produced_at": "2026-12-02T15:20:09.680Z"
 }
