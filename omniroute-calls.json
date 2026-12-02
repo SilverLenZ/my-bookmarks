@@ -10,7 +10,7 @@
       "provider": "opencode-go"
     },
     "thoth-main": {
-      "calls_15m": 1,
+      "calls_15m": 0,
       "calls_24h": 373,
       "calls_60m": 1,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "zumbrel-umbrel"
     }
   },
-  "produced_at": "2026-12-02T21:15:32.878Z"
+  "produced_at": "2026-12-02T21:20:11.940Z"
 }
