@@ -10,9 +10,9 @@
       "provider": "opencode-go"
     },
     "thoth-main": {
-      "calls_15m": 1,
+      "calls_15m": 0,
       "calls_24h": 399,
-      "calls_60m": 9,
+      "calls_60m": 8,
       "errors_60m": 0,
       "last_call_at": "2026-12-02T17:51:40.490Z",
       "last_model": "deepseek-v4.1-flash",
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-02T18:05:32.021Z"
+  "produced_at": "2026-12-02T18:10:11.906Z"
 }
