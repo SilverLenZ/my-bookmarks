@@ -2,10 +2,10 @@
   "combos": {
     "maat-main": {
       "calls_15m": 3,
-      "calls_24h": 139,
-      "calls_60m": 18,
+      "calls_24h": 140,
+      "calls_60m": 19,
       "errors_60m": 0,
-      "last_call_at": "2026-12-02T13:44:30.725Z",
+      "last_call_at": "2026-12-02T13:54:14.025Z",
       "last_model": "qwen3.7-plus",
       "provider": "opencode-go"
     },
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-02T13:50:31.982Z"
+  "produced_at": "2026-12-02T13:55:16.875Z"
 }
