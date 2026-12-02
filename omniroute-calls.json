@@ -10,7 +10,7 @@
       "provider": "opencode-go"
     },
     "thoth-main": {
-      "calls_15m": 7,
+      "calls_15m": 0,
       "calls_24h": 813,
       "calls_60m": 74,
       "errors_60m": 1,
@@ -28,5 +28,5 @@
       "provider": "opencode-go"
     }
   },
-  "produced_at": "2026-12-02T02:15:32.036Z"
+  "produced_at": "2026-12-02T02:20:18.149Z"
 }
