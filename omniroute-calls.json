@@ -21,12 +21,12 @@
     "zumbrel-main": {
       "calls_15m": 0,
       "calls_24h": 158,
-      "calls_60m": 38,
+      "calls_60m": 18,
       "errors_60m": 2,
       "last_call_at": "2026-12-02T21:04:22.936Z",
       "last_model": "zumbrel-umbrel",
       "provider": "zumbrel-umbrel"
     }
   },
-  "produced_at": "2026-12-02T22:00:01.949Z"
+  "produced_at": "2026-12-02T22:00:32.647Z"
 }
