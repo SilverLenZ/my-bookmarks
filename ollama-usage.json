@@ -51,24 +51,5 @@
     ],
     "checked_at": "2026-11-07T18:45:14Z",
     "status": "ok"
-  },
-  "opencode": {
-    "metrics": [
-      {
-        "label": "Session limit",
-        "used_pct": 3
-      },
-      {
-        "label": "Weekly limit",
-        "used_pct": 16
-      },
-      {
-        "label": "Monthly limit",
-        "used_pct": 65
-      }
-    ],
-    "checked_at": "2026-12-02T17:48:57.545559Z",
-    "status": "ok",
-    "scope": "Go plan - one pool across all clients"
   }
 }
