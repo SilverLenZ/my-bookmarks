@@ -227,7 +227,7 @@
     <section class="usage-panel" id="usage-panel" aria-label="Fleet token usage">
       <div class="usage-head">
         <h2>Fleet tokens</h2>
-        <span class="usage-cadence">Ollama ~hourly · ChatGPT ~hourly · OpenCode ~hourly · Free Inference ~hourly · reload for latest</span>
+        <span class="usage-cadence">Ollama ~hourly · ChatGPT ~hourly · OpenCode ~hourly · Gemini ~hourly · Free Inference ~hourly · reload for latest</span>
       </div>
       <div class="usage-cards">
         <article class="usage-card">
@@ -246,6 +246,12 @@
           <p class="usage-scope" id="scope-opencode"></p>
           <div class="usage-rows" id="rows-opencode"></div>
           <p class="usage-meta" id="meta-opencode">Loading…</p>
+        </article>
+        <article class="usage-card">
+          <div class="usage-card-head"><h3>Gemini Pro</h3><a class="usage-card-link" href="https://gemini.google.com/u/3/usage" target="_blank" rel="noopener noreferrer" aria-label="Open Gemini usage limits">↗</a></div>
+          <p class="usage-scope" id="scope-gemini"></p>
+          <div class="usage-rows" id="rows-gemini"></div>
+          <p class="usage-meta" id="meta-gemini">Loading…</p>
         </article>
 
       </div>
@@ -382,7 +388,7 @@
   <script>
     (function () {
       const STALE_HOURS = 6;
-      const ACCTS = ['paid', 'chatgpt', 'opencode', 'freeinference'];
+      const ACCTS = ['paid', 'chatgpt', 'opencode', 'gemini', 'freeinference'];
       function fmtPct(v) {
         if (v === null || v === undefined || isNaN(Number(v))) return '–';
         const n = Number(v);
@@ -606,6 +612,7 @@
         const usage = res[0], balance = res[1], finference = res[2];
         render('chatgpt', usage && usage.chatgpt, {});
         render('opencode', usage && usage.opencode, {});
+        render('gemini', usage && usage.gemini, {});
         render('freeinference', finference && finference.freeinference, {});
         renderOllama('paid', 'main-paid', ['Session limit', 'Weekly limit'], 'Ollama main-paid', 'Ollama Paid · grandfathered', usage && usage.paid, balance);
       });
