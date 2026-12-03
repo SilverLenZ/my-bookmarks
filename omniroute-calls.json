@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 185,
-      "calls_60m": 73,
+      "calls_60m": 49,
       "errors_60m": 0,
       "last_call_at": "2026-12-03T04:20:57.212Z",
       "last_model": "gpt-6-luna",
@@ -11,7 +11,7 @@
     },
     "thoth-main": {
       "calls_15m": 0,
-      "calls_24h": 496,
+      "calls_24h": 495,
       "calls_60m": 6,
       "errors_60m": 0,
       "last_call_at": "2026-12-03T04:00:52.704Z",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-03T04:45:32.061Z"
+  "produced_at": "2026-12-03T04:50:16.721Z"
 }
