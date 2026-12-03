@@ -31,10 +31,10 @@
       },
       {
         "label": "Weekly limit",
-        "used_pct": 3
+        "used_pct": 4
       }
     ],
-    "checked_at": "2026-12-03T02:42:00Z",
+    "checked_at": "2026-12-03T03:43:00Z",
     "status": "ok",
     "scope": "Codex, Work, agents & Excel - not chats"
   },
