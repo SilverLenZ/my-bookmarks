@@ -1,11 +1,11 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
-      "calls_24h": 126,
-      "calls_60m": 10,
+      "calls_15m": 24,
+      "calls_24h": 150,
+      "calls_60m": 34,
       "errors_60m": 0,
-      "last_call_at": "2026-12-03T03:17:14.316Z",
+      "last_call_at": "2026-12-03T03:48:16.969Z",
       "last_model": "gpt-6-luna",
       "provider": "codex"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-03T03:45:32.067Z"
+  "produced_at": "2026-12-03T03:50:16.643Z"
 }
