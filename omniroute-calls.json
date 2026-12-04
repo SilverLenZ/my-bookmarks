@@ -21,12 +21,12 @@
     "zumbrel-main": {
       "calls_15m": 0,
       "calls_24h": 256,
-      "calls_60m": 9,
+      "calls_60m": 4,
       "errors_60m": 1,
       "last_call_at": "2026-12-04T13:00:35.252Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-04T13:35:11.962Z"
+  "produced_at": "2026-12-04T13:35:32.164Z"
 }
