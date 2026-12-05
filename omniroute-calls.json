@@ -10,11 +10,11 @@
       "provider": "freeinference"
     },
     "thoth-main": {
-      "calls_15m": 0,
-      "calls_24h": 104,
-      "calls_60m": 0,
+      "calls_15m": 9,
+      "calls_24h": 113,
+      "calls_60m": 9,
       "errors_60m": 0,
-      "last_call_at": "2026-12-05T10:05:19.268Z",
+      "last_call_at": "2026-12-05T13:54:56.128Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-05T13:50:11.917Z"
+  "produced_at": "2026-12-05T13:55:20.351Z"
 }
