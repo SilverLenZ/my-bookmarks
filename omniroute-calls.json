@@ -19,14 +19,14 @@
       "provider": "ollama-cloud"
     },
     "zumbrel-main": {
-      "calls_15m": 6,
-      "calls_24h": 174,
-      "calls_60m": 15,
+      "calls_15m": 4,
+      "calls_24h": 175,
+      "calls_60m": 16,
       "errors_60m": 0,
-      "last_call_at": "2026-12-05T02:27:01.211Z",
+      "last_call_at": "2026-12-05T02:37:02.440Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-05T02:40:20.498Z"
+  "produced_at": "2026-12-05T02:40:32.215Z"
 }
