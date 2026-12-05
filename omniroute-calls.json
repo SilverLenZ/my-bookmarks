@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 451,
-      "calls_60m": 65,
+      "calls_60m": 45,
       "errors_60m": 0,
       "last_call_at": "2026-12-05T04:36:43.126Z",
       "last_model": "deepseek-v4-flash",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-05T05:20:22.958Z"
+  "produced_at": "2026-12-05T05:25:17.346Z"
 }
