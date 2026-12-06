@@ -10,7 +10,7 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 9,
+      "calls_15m": 0,
       "calls_24h": 202,
       "calls_60m": 9,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-06T05:30:31.990Z"
+  "produced_at": "2026-12-06T05:35:21.835Z"
 }
