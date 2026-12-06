@@ -11,7 +11,7 @@
     },
     "thoth-main": {
       "calls_15m": 0,
-      "calls_24h": 202,
+      "calls_24h": 200,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-06T05:16:04.861Z",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-06T06:25:31.971Z"
+  "produced_at": "2026-12-06T06:30:21.099Z"
 }
