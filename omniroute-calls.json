@@ -1,7 +1,7 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 119,
+      "calls_15m": 65,
       "calls_24h": 1036,
       "calls_60m": 474,
       "errors_60m": 44,
@@ -10,7 +10,7 @@
       "provider": "freeinference"
     },
     "thoth-main": {
-      "calls_15m": 26,
+      "calls_15m": 18,
       "calls_24h": 1021,
       "calls_60m": 101,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-08T15:55:32.020Z"
+  "produced_at": "2026-12-08T16:00:03.716Z"
 }
