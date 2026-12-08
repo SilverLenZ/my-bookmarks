@@ -1,11 +1,11 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 26,
-      "calls_24h": 284,
-      "calls_60m": 26,
+      "calls_15m": 30,
+      "calls_24h": 288,
+      "calls_60m": 30,
       "errors_60m": 0,
-      "last_call_at": "2026-12-08T13:19:27.683Z",
+      "last_call_at": "2026-12-08T13:20:38.845Z",
       "last_model": "deepseek-v4-flash",
       "provider": "freeinference"
     },
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-08T13:20:31.994Z"
+  "produced_at": "2026-12-08T13:25:09.143Z"
 }
