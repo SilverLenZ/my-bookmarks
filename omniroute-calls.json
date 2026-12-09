@@ -3,15 +3,15 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 1163,
-      "calls_60m": 2,
+      "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T01:08:52.422Z",
       "last_model": "gpt-6-luna",
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 57,
-      "calls_24h": 1554,
+      "calls_15m": 50,
+      "calls_24h": 1533,
       "calls_60m": 140,
       "errors_60m": 1,
       "last_call_at": "2026-12-09T02:03:57.040Z",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T02:05:32.078Z"
+  "produced_at": "2026-12-09T02:10:09.325Z"
 }
