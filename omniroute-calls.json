@@ -10,9 +10,9 @@
       "provider": "freeinference"
     },
     "thoth-main": {
-      "calls_15m": 8,
+      "calls_15m": 0,
       "calls_24h": 1674,
-      "calls_60m": 41,
+      "calls_60m": 23,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T05:16:08.441Z",
       "last_model": "deepseek-v4.1-flash",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T05:30:31.962Z"
+  "produced_at": "2026-12-09T05:35:02.062Z"
 }
