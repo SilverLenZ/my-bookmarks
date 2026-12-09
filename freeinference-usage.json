@@ -2,7 +2,7 @@
   "freeinference": {
     "status": "ok",
     "scope": "Daily compute quota across all models",
-    "checked_at": "2026-12-09T09:13:17Z",
+    "checked_at": "2026-12-09T10:13:22Z",
     "metrics": [
       {
         "label": "Daily limit",
