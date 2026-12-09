@@ -11,8 +11,8 @@
     },
     "thoth-main": {
       "calls_15m": 0,
-      "calls_24h": 801,
-      "calls_60m": 37,
+      "calls_24h": 795,
+      "calls_60m": 32,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T22:35:39.442Z",
       "last_model": "meta/muse-ember-1.1:free",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T22:55:32.072Z"
+  "produced_at": "2026-12-09T23:00:19.581Z"
 }
