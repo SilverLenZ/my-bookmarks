@@ -1,7 +1,7 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 15,
+      "calls_15m": 14,
       "calls_24h": 1548,
       "calls_60m": 295,
       "errors_60m": 28,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T03:55:32.160Z"
+  "produced_at": "2026-12-09T04:00:18.204Z"
 }
