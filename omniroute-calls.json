@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 24,
       "calls_24h": 1546,
-      "calls_60m": 91,
+      "calls_60m": 75,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T04:17:19.683Z",
       "last_model": "deepseek-v4-flash",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T04:25:32.021Z"
+  "produced_at": "2026-12-09T04:30:02.481Z"
 }
