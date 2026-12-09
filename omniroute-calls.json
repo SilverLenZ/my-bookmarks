@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 12,
       "calls_24h": 1489,
-      "calls_60m": 169,
+      "calls_60m": 155,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T01:04:55.560Z",
       "last_model": "deepseek-v4.1-flash",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T01:10:32.016Z"
+  "produced_at": "2026-12-09T01:15:03.990Z"
 }
