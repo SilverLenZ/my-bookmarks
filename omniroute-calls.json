@@ -2,7 +2,7 @@
   "combos": {
     "maat-main": {
       "calls_15m": 0,
-      "calls_24h": 590,
+      "calls_24h": 581,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T14:05:02.537Z",
@@ -11,7 +11,7 @@
     },
     "thoth-main": {
       "calls_15m": 0,
-      "calls_24h": 1027,
+      "calls_24h": 1011,
       "calls_60m": 7,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T16:01:47.176Z",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T16:35:32.015Z"
+  "produced_at": "2026-12-09T16:40:02.402Z"
 }
