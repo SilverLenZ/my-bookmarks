@@ -19,14 +19,14 @@
       "provider": "ollama-cloud"
     },
     "zumbrel-main": {
-      "calls_15m": 0,
-      "calls_24h": 165,
-      "calls_60m": 0,
+      "calls_15m": 3,
+      "calls_24h": 168,
+      "calls_60m": 3,
       "errors_60m": 0,
-      "last_call_at": "2026-12-08T21:16:31.671Z",
+      "last_call_at": "2026-12-09T01:31:29.858Z",
       "last_model": "gpt-6-luna",
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T01:35:09.180Z"
+  "produced_at": "2026-12-09T01:35:31.968Z"
 }
