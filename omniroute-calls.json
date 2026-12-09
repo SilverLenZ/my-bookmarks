@@ -10,8 +10,8 @@
       "provider": "freeinference"
     },
     "thoth-main": {
-      "calls_15m": 12,
-      "calls_24h": 1678,
+      "calls_15m": 0,
+      "calls_24h": 1657,
       "calls_60m": 21,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T11:16:43.993Z",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T11:30:32.457Z"
+  "produced_at": "2026-12-09T11:35:21.927Z"
 }
