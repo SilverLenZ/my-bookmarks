@@ -2,7 +2,7 @@
   "combos": {
     "maat-main": {
       "calls_15m": 0,
-      "calls_24h": 654,
+      "calls_24h": 643,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T14:05:02.537Z",
@@ -10,8 +10,8 @@
       "provider": "openrouter"
     },
     "thoth-main": {
-      "calls_15m": 7,
-      "calls_24h": 1098,
+      "calls_15m": 0,
+      "calls_24h": 1079,
       "calls_60m": 18,
       "errors_60m": 0,
       "last_call_at": "2026-12-09T16:01:47.176Z",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-09T16:15:32.064Z"
+  "produced_at": "2026-12-09T16:20:08.947Z"
 }
