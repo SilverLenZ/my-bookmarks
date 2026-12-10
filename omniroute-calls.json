@@ -19,7 +19,7 @@
       "provider": "openrouter"
     },
     "zumbrel-main": {
-      "calls_15m": 7,
+      "calls_15m": 6,
       "calls_24h": 48,
       "calls_60m": 7,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T05:45:21.900Z"
+  "produced_at": "2026-12-10T05:45:32.053Z"
 }
