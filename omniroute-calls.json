@@ -1,20 +1,20 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
-      "calls_24h": 114,
-      "calls_60m": 14,
+      "calls_15m": 3,
+      "calls_24h": 117,
+      "calls_60m": 3,
       "errors_60m": 0,
-      "last_call_at": "2026-12-10T04:18:17.759Z",
+      "last_call_at": "2026-12-10T05:18:33.859Z",
       "last_model": "gpt-6.1-sol",
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 0,
-      "calls_24h": 334,
-      "calls_60m": 7,
+      "calls_15m": 9,
+      "calls_24h": 335,
+      "calls_60m": 16,
       "errors_60m": 0,
-      "last_call_at": "2026-12-10T04:56:01.680Z",
+      "last_call_at": "2026-12-10T05:16:59.546Z",
       "last_model": "meta/muse-ember-1.1:free",
       "provider": "openrouter"
     },
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T05:15:32.081Z"
+  "produced_at": "2026-12-10T05:20:02.692Z"
 }
