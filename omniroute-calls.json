@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 0,
       "calls_24h": 277,
-      "calls_60m": 16,
+      "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-10T18:20:14.494Z",
       "last_model": "gpt-6.2-sol",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T19:15:32.171Z"
+  "produced_at": "2026-12-10T19:20:22.031Z"
 }
