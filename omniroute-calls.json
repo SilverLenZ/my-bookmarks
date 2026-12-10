@@ -10,13 +10,13 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 24,
-      "calls_24h": 624,
-      "calls_60m": 30,
-      "errors_60m": 12,
-      "last_call_at": "2026-12-10T01:33:25.271Z",
-      "last_model": "deepseek-v4.1-flash",
-      "provider": "ollama-cloud"
+      "calls_15m": 31,
+      "calls_24h": 631,
+      "calls_60m": 35,
+      "errors_60m": 16,
+      "last_call_at": "2026-12-10T01:40:12.179Z",
+      "last_model": "meta/muse-ember-1.1:free",
+      "provider": "openrouter"
     },
     "zumbrel-main": {
       "calls_15m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T01:35:32.345Z"
+  "produced_at": "2026-12-10T01:40:12.455Z"
 }
