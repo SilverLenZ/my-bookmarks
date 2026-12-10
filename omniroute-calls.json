@@ -12,8 +12,8 @@
     "thoth-main": {
       "calls_15m": 0,
       "calls_24h": 535,
-      "calls_60m": 68,
-      "errors_60m": 16,
+      "calls_60m": 48,
+      "errors_60m": 6,
       "last_call_at": "2026-12-10T02:04:31.301Z",
       "last_model": "meta/muse-ember-1.1:free",
       "provider": "openrouter"
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T02:25:32.127Z"
+  "produced_at": "2026-12-10T02:30:05.211Z"
 }
