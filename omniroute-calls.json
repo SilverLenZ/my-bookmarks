@@ -11,10 +11,10 @@
     },
     "thoth-main": {
       "calls_15m": 2,
-      "calls_24h": 345,
-      "calls_60m": 17,
+      "calls_24h": 338,
+      "calls_60m": 18,
       "errors_60m": 0,
-      "last_call_at": "2026-12-10T04:39:59.533Z",
+      "last_call_at": "2026-12-10T04:45:51.131Z",
       "last_model": "meta/muse-ember-1.1:free",
       "provider": "openrouter"
     },
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T04:45:32.072Z"
+  "produced_at": "2026-12-10T04:50:11.902Z"
 }
