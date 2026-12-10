@@ -19,14 +19,14 @@
       "provider": "openrouter"
     },
     "zumbrel-main": {
-      "calls_15m": 1,
-      "calls_24h": 49,
-      "calls_60m": 1,
+      "calls_15m": 2,
+      "calls_24h": 47,
+      "calls_60m": 2,
       "errors_60m": 0,
-      "last_call_at": "2026-12-10T09:00:29.782Z",
+      "last_call_at": "2026-12-10T09:00:37.105Z",
       "last_model": "gpt-6.1-terra",
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T09:05:11.871Z"
+  "produced_at": "2026-12-10T09:05:32.067Z"
 }
