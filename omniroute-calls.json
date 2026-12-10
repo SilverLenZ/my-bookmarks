@@ -1,7 +1,7 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 14,
+      "calls_15m": 0,
       "calls_24h": 114,
       "calls_60m": 14,
       "errors_60m": 0,
@@ -10,11 +10,11 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 1,
-      "calls_24h": 361,
-      "calls_60m": 15,
+      "calls_15m": 2,
+      "calls_24h": 344,
+      "calls_60m": 16,
       "errors_60m": 0,
-      "last_call_at": "2026-12-10T04:25:33.791Z",
+      "last_call_at": "2026-12-10T04:32:08.918Z",
       "last_model": "meta/muse-ember-1.1:free",
       "provider": "openrouter"
     },
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T04:30:32.026Z"
+  "produced_at": "2026-12-10T04:35:10.528Z"
 }
