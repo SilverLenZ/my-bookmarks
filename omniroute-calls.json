@@ -2,7 +2,7 @@
   "combos": {
     "maat-main": {
       "calls_15m": 0,
-      "calls_24h": 143,
+      "calls_24h": 139,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-10T02:04:20.822Z",
@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 0,
       "calls_24h": 382,
-      "calls_60m": 1,
+      "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-10T02:39:25.670Z",
       "last_model": "meta/muse-ember-1.1:free",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-10T03:35:32.054Z"
+  "produced_at": "2026-12-10T03:40:11.910Z"
 }
