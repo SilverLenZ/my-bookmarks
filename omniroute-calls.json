@@ -19,7 +19,7 @@
       "provider": "codex"
     },
     "zumbrel-main": {
-      "calls_15m": 2,
+      "calls_15m": 1,
       "calls_24h": 69,
       "calls_60m": 2,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-11T09:15:11.937Z"
+  "produced_at": "2026-12-11T09:15:32.157Z"
 }
