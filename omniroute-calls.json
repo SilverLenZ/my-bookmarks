@@ -10,13 +10,13 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 4,
-      "calls_24h": 404,
-      "calls_60m": 24,
+      "calls_15m": 5,
+      "calls_24h": 409,
+      "calls_60m": 23,
       "errors_60m": 0,
-      "last_call_at": "2026-12-11T17:31:43.235Z",
-      "last_model": "gpt-6.2-sol",
-      "provider": "codex"
+      "last_call_at": "2026-12-11T17:49:02.977Z",
+      "last_model": "kimi-k2.7-code",
+      "provider": "ollama-cloud"
     },
     "zumbrel-main": {
       "calls_15m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-11T17:45:32.027Z"
+  "produced_at": "2026-12-11T17:50:03.158Z"
 }
