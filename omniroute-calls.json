@@ -10,7 +10,7 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 9,
+      "calls_15m": 6,
       "calls_24h": 404,
       "calls_60m": 24,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-11T17:35:32.207Z"
+  "produced_at": "2026-12-11T17:40:09.370Z"
 }
