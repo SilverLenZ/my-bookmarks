@@ -3,18 +3,18 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 80,
-      "calls_60m": 11,
+      "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-11T21:17:36.485Z",
       "last_model": "gpt-6.1-sol",
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 7,
-      "calls_24h": 447,
+      "calls_15m": 4,
+      "calls_24h": 450,
       "calls_60m": 20,
       "errors_60m": 0,
-      "last_call_at": "2026-12-11T22:05:40.230Z",
+      "last_call_at": "2026-12-11T22:15:57.814Z",
       "last_model": "kimi-k2.7-code",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-11T22:15:32.073Z"
+  "produced_at": "2026-12-11T22:20:12.020Z"
 }
