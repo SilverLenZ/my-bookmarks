@@ -1,7 +1,7 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 17,
+      "calls_15m": 0,
       "calls_24h": 84,
       "calls_60m": 17,
       "errors_60m": 0,
@@ -11,10 +11,10 @@
     },
     "thoth-main": {
       "calls_15m": 3,
-      "calls_24h": 479,
+      "calls_24h": 482,
       "calls_60m": 16,
       "errors_60m": 0,
-      "last_call_at": "2026-12-12T04:15:53.009Z",
+      "last_call_at": "2026-12-12T04:30:58.350Z",
       "last_model": "kimi-k2.7-code",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-12T04:30:32.000Z"
+  "produced_at": "2026-12-12T04:35:11.156Z"
 }
