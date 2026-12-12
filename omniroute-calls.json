@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 4,
       "calls_24h": 766,
-      "calls_60m": 41,
+      "calls_60m": 38,
       "errors_60m": 0,
       "last_call_at": "2026-12-12T18:30:59.300Z",
       "last_model": "gpt-6.2-sol",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-12T18:35:32.186Z"
+  "produced_at": "2026-12-12T18:40:11.897Z"
 }
