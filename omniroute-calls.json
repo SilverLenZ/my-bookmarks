@@ -10,11 +10,11 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 7,
-      "calls_24h": 869,
+      "calls_15m": 13,
+      "calls_24h": 873,
       "calls_60m": 87,
       "errors_60m": 0,
-      "last_call_at": "2026-12-12T20:22:25.948Z",
+      "last_call_at": "2026-12-12T20:34:31.452Z",
       "last_model": "gpt-6.2-sol",
       "provider": "codex"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-12T20:30:32.137Z"
+  "produced_at": "2026-12-12T20:35:02.352Z"
 }
