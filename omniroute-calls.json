@@ -10,9 +10,9 @@
       "provider": "ollama-cloud"
     },
     "thoth-main": {
-      "calls_15m": 15,
+      "calls_15m": 12,
       "calls_24h": 871,
-      "calls_60m": 97,
+      "calls_60m": 96,
       "errors_60m": 0,
       "last_call_at": "2026-12-13T23:30:50.197Z",
       "last_model": "meta/muse-ember-1.1:free",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-13T23:35:32.113Z"
+  "produced_at": "2026-12-13T23:40:01.930Z"
 }
