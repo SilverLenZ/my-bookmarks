@@ -1,34 +1,34 @@
 {
-  "paid": {
-    "metrics": [
-      {"label": "Session limit", "used_pct": 7.8},
-      {"label": "Weekly limit", "used_pct": 23}
+  'paid': {
+    'metrics': [
+      {'label': 'Session limit', 'used_pct': 7.8},
+      {'label': 'Weekly limit', 'used_pct': 23}
     ],
-    "checked_at": "2026-11-05T02:39:07Z",
-    "status": "ok"
+    'checked_at': '2026-11-05T02:39:07Z',
+    'status': 'ok'
   },
-  "free": {
-    "metrics": [
-      {"label": "Monthly limit", "used_pct": 88.3}
+  'free': {
+    'metrics': [
+      {'label': 'Monthly limit', 'used_pct': 88.3}
     ],
-    "checked_at": "2026-11-05T02:39:07Z",
-    "status": "ok"
+    'checked_at': '2026-11-05T02:39:07Z',
+    'status': 'ok'
   },
-  "chatgpt": {
-    "metrics": [
-      {"label": "5-hour limit", "used_pct": 0},
-      {"label": "Weekly limit", "used_pct": 47}
+  'chatgpt': {
+    'metrics': [
+      {'label': '5-hour limit', 'used_pct': 0},
+      {'label': 'Weekly limit', 'used_pct': 47}
     ],
-    "checked_at": "2026-12-13T09:48:34Z",
-    "status": "ok",
-    "scope": "Codex, Work, agents & Excel - not chats"
+    'checked_at': '2026-12-13T10:47:12Z',
+    'status': 'ok',
+    'scope': 'Codex, Work, agents & Excel - not chats'
   },
-  "grok": {
-    "metrics": [
-      {"label": "Weekly limit", "used_pct": 73},
-      {"label": "Bot weekly limit", "used_pct": 16}
+  'grok': {
+    'metrics': [
+      {'label': 'Weekly limit', 'used_pct': 73},
+      {'label': 'Bot weekly limit', 'used_pct': 16}
     ],
-    "checked_at": "2026-11-07T18:45:14Z",
-    "status": "ok"
+    'checked_at': '2026-11-07T18:45:14Z',
+    'status': 'ok'
   }
 }
