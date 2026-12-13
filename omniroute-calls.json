@@ -10,11 +10,11 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 17,
-      "calls_24h": 1391,
-      "calls_60m": 44,
+      "calls_15m": 18,
+      "calls_24h": 1392,
+      "calls_60m": 45,
       "errors_60m": 1,
-      "last_call_at": "2026-12-13T02:24:36.989Z",
+      "last_call_at": "2026-12-13T02:26:23.421Z",
       "last_model": "kimi-k2.7-code",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-13T02:25:32.073Z"
+  "produced_at": "2026-12-13T02:30:02.083Z"
 }
