@@ -16,10 +16,10 @@
   },
   "chatgpt": {
     "metrics": [
-      {"label": "5-hour limit", "used_pct": 54},
-      {"label": "Weekly limit", "used_pct": 36}
+      {"label": "5-hour limit", "used_pct": 84},
+      {"label": "Weekly limit", "used_pct": 41}
     ],
-    "checked_at": "2026-12-13T00:46:48Z",
+    "checked_at": "2026-12-13T01:47:07Z",
     "status": "ok",
     "scope": "Codex, Work, agents & Excel - not chats"
   },
