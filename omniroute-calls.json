@@ -10,11 +10,11 @@
       "provider": "ollama-cloud"
     },
     "thoth-main": {
-      "calls_15m": 2,
-      "calls_24h": 1328,
-      "calls_60m": 15,
+      "calls_15m": 3,
+      "calls_24h": 1321,
+      "calls_60m": 13,
       "errors_60m": 0,
-      "last_call_at": "2026-12-13T18:00:33.198Z",
+      "last_call_at": "2026-12-13T18:16:04.427Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-13T18:15:32.149Z"
+  "produced_at": "2026-12-13T18:20:11.946Z"
 }
