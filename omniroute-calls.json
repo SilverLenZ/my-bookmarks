@@ -2,7 +2,7 @@
   "combos": {
     "maat-main": {
       "calls_15m": 0,
-      "calls_24h": 403,
+      "calls_24h": 400,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-14T13:18:04.309Z",
@@ -10,7 +10,7 @@
       "provider": "openrouter"
     },
     "thoth-main": {
-      "calls_15m": 3,
+      "calls_15m": 2,
       "calls_24h": 563,
       "calls_60m": 14,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-14T14:20:21.915Z"
+  "produced_at": "2026-12-14T14:25:02.010Z"
 }
