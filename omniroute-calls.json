@@ -19,14 +19,14 @@
       "provider": "ollama-cloud"
     },
     "zumbrel-main": {
-      "calls_15m": 7,
-      "calls_24h": 65,
-      "calls_60m": 10,
+      "calls_15m": 12,
+      "calls_24h": 70,
+      "calls_60m": 15,
       "errors_60m": 0,
-      "last_call_at": "2026-12-14T04:59:14.094Z",
+      "last_call_at": "2026-12-14T05:05:20.076Z",
       "last_model": "kimi-k2.7-code",
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-14T05:05:22.040Z"
+  "produced_at": "2026-12-14T05:05:32.078Z"
 }
