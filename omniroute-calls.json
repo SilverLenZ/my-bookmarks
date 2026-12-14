@@ -10,7 +10,7 @@
       "provider": "openrouter"
     },
     "thoth-main": {
-      "calls_15m": 4,
+      "calls_15m": 3,
       "calls_24h": 475,
       "calls_60m": 10,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-14T22:20:11.902Z"
+  "produced_at": "2026-12-14T22:25:13.551Z"
 }
