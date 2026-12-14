@@ -1,20 +1,20 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
-      "calls_24h": 1053,
-      "calls_60m": 1,
+      "calls_15m": 13,
+      "calls_24h": 1066,
+      "calls_60m": 14,
       "errors_60m": 0,
-      "last_call_at": "2026-12-14T08:07:21.376Z",
+      "last_call_at": "2026-12-14T09:01:52.009Z",
       "last_model": "meta/muse-ember-1.1:free",
       "provider": "openrouter"
     },
     "thoth-main": {
-      "calls_15m": 0,
-      "calls_24h": 688,
+      "calls_15m": 2,
+      "calls_24h": 679,
       "calls_60m": 2,
       "errors_60m": 0,
-      "last_call_at": "2026-12-14T08:00:47.784Z",
+      "last_call_at": "2026-12-14T09:00:39.516Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-14T09:00:11.132Z"
+  "produced_at": "2026-12-14T09:05:02.439Z"
 }
