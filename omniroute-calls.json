@@ -10,11 +10,11 @@
       "provider": "openrouter"
     },
     "thoth-main": {
-      "calls_15m": 22,
-      "calls_24h": 536,
-      "calls_60m": 53,
+      "calls_15m": 2,
+      "calls_24h": 518,
+      "calls_60m": 49,
       "errors_60m": 0,
-      "last_call_at": "2026-12-14T16:19:05.896Z",
+      "last_call_at": "2026-12-14T16:32:31.260Z",
       "last_model": "deepseek-v4.1-flash",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-14T16:30:17.088Z"
+  "produced_at": "2026-12-14T16:35:21.888Z"
 }
