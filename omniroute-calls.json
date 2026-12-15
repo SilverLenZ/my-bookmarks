@@ -21,12 +21,12 @@
     "zumbrel-main": {
       "calls_15m": 0,
       "calls_24h": 104,
-      "calls_60m": 2,
+      "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-15T09:00:52.010Z",
       "last_model": "kimi-k2.7-code",
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-15T10:05:11.896Z"
+  "produced_at": "2026-12-15T10:06:21.136Z"
 }
