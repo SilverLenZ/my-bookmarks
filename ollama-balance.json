@@ -4,7 +4,7 @@
       "checked_at": "2026-11-10T01:35:23.461Z",
       "status": "error",
       "error_code": "no included allowance reported",
-      "last_attempt_at": "2026-12-15T09:44:44.924498Z",
+      "last_attempt_at": "2026-12-15T10:44:51.635860Z",
       "monthly": {
         "period_from": "2026-10-23T23:14:19.956Z",
         "period_until": "2026-11-23T23:14:19.956Z",
@@ -12,17 +12,17 @@
       }
     },
     "main-paid": {
-      "checked_at": "2026-12-15T09:44:44.924498Z",
+      "checked_at": "2026-12-15T10:44:51.635860Z",
       "status": "ok",
       "session": {
-        "used_pct": 1.3,
+        "used_pct": 2.2,
         "resets_at": "2026-12-15T12:00:00Z"
       },
       "weekly": {
-        "used_pct": 9.3,
+        "used_pct": 9.5,
         "resets_at": "2026-12-21T00:00:00Z"
       }
     }
   },
-  "produced_at": "2026-12-15T09:44:44.924498Z"
+  "produced_at": "2026-12-15T10:44:51.635860Z"
 }
