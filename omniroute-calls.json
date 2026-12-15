@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 2,
       "calls_24h": 259,
-      "calls_60m": 30,
+      "calls_60m": 28,
       "errors_60m": 0,
       "last_call_at": "2026-12-15T16:45:32.878Z",
       "last_model": "deepseek-v4.1-flash",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-15T16:50:11.923Z"
+  "produced_at": "2026-12-15T16:55:11.899Z"
 }
