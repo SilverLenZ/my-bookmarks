@@ -10,7 +10,7 @@
       "provider": "freeinference"
     },
     "thoth-main": {
-      "calls_15m": 1,
+      "calls_15m": 0,
       "calls_24h": 320,
       "calls_60m": 8,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-15T06:25:02.214Z"
+  "produced_at": "2026-12-15T06:25:11.881Z"
 }
