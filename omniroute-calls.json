@@ -1,17 +1,17 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 30,
-      "calls_24h": 460,
-      "calls_60m": 77,
+      "calls_15m": 34,
+      "calls_24h": 464,
+      "calls_60m": 81,
       "errors_60m": 1,
-      "last_call_at": "2026-12-16T01:20:07.451Z",
+      "last_call_at": "2026-12-16T01:20:25.068Z",
       "last_model": "deepseek-v4.1-flash:1214",
       "provider": "ollama-cloud"
     },
     "thoth-main": {
-      "calls_15m": 20,
-      "calls_24h": 784,
+      "calls_15m": 3,
+      "calls_24h": 782,
       "calls_60m": 141,
       "errors_60m": 0,
       "last_call_at": "2026-12-16T01:18:52.363Z",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-16T01:25:03.997Z"
+  "produced_at": "2026-12-16T01:25:19.059Z"
 }
