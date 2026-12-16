@@ -1,7 +1,7 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 26,
+      "calls_15m": 20,
       "calls_24h": 2384,
       "calls_60m": 107,
       "errors_60m": 0,
@@ -10,8 +10,8 @@
       "provider": "ollama-cloud"
     },
     "thoth-main": {
-      "calls_15m": 49,
-      "calls_24h": 1513,
+      "calls_15m": 43,
+      "calls_24h": 1507,
       "calls_60m": 114,
       "errors_60m": 0,
       "last_call_at": "2026-12-16T21:04:34.728Z",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-16T21:10:02.538Z"
+  "produced_at": "2026-12-16T21:10:21.978Z"
 }
