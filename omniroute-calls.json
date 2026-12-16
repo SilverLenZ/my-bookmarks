@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 13,
       "calls_24h": 1319,
-      "calls_60m": 102,
+      "calls_60m": 68,
       "errors_60m": 0,
       "last_call_at": "2026-12-16T13:01:17.885Z",
       "last_model": "deepseek-v4.1-flash:1214",
@@ -11,8 +11,8 @@
     },
     "thoth-main": {
       "calls_15m": 11,
-      "calls_24h": 1179,
-      "calls_60m": 63,
+      "calls_24h": 1178,
+      "calls_60m": 58,
       "errors_60m": 0,
       "last_call_at": "2026-12-16T13:04:20.902Z",
       "last_model": "deepseek-v4.1-flash:1214",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-16T13:05:21.900Z"
+  "produced_at": "2026-12-16T13:10:02.025Z"
 }
