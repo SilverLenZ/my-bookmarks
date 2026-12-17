@@ -3,7 +3,7 @@
     "main": {
       "checked_at": "2026-11-10T01:35:23.461Z",
       "error_code": "invalid_payload",
-      "last_attempt_at": "2026-12-17T20:55:14.542Z",
+      "last_attempt_at": "2026-12-17T21:00:06.475Z",
       "monthly": {
         "period_from": "2026-10-23T23:14:19.956Z",
         "period_until": "2026-11-23T23:14:19.956Z",
@@ -12,17 +12,17 @@
       "status": "error"
     },
     "main-paid": {
-      "checked_at": "2026-12-17T20:55:14.542Z",
+      "checked_at": "2026-12-17T21:00:06.475Z",
       "session": {
         "resets_at": "2026-12-18T00:00:00.000Z",
-        "used_pct": 4.6
+        "used_pct": 7.2
       },
       "status": "ok",
       "weekly": {
         "resets_at": "2026-12-21T00:00:00.000Z",
-        "used_pct": 43.2
+        "used_pct": 43.6
       }
     }
   },
-  "produced_at": "2026-12-17T20:55:14.542Z"
+  "produced_at": "2026-12-17T21:00:06.475Z"
 }
