@@ -2,7 +2,7 @@
   "combos": {
     "maat-main": {
       "calls_15m": 14,
-      "calls_24h": 1027,
+      "calls_24h": 989,
       "calls_60m": 52,
       "errors_60m": 0,
       "last_call_at": "2026-12-17T18:16:52.222Z",
@@ -10,10 +10,10 @@
       "provider": "ollama-cloud"
     },
     "thoth-main": {
-      "calls_15m": 21,
+      "calls_15m": 0,
       "calls_24h": 823,
-      "calls_60m": 57,
-      "errors_60m": 2,
+      "calls_60m": 46,
+      "errors_60m": 0,
       "last_call_at": "2026-12-17T18:09:59.111Z",
       "last_model": "gpt-6.2-sol",
       "provider": "codex"
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-17T18:20:15.156Z"
+  "produced_at": "2026-12-17T18:25:13.896Z"
 }
