@@ -10,7 +10,7 @@
       "provider": "ollama-cloud"
     },
     "thoth-main": {
-      "calls_15m": 12,
+      "calls_15m": 5,
       "calls_24h": 566,
       "calls_60m": 12,
       "errors_60m": 1,
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-18T10:15:33.519Z"
+  "produced_at": "2026-12-18T10:20:21.907Z"
 }
