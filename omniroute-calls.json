@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 475,
-      "calls_60m": 20,
+      "calls_60m": 13,
       "errors_60m": 0,
       "last_call_at": "2026-12-18T06:04:21.764Z",
       "last_model": "deepseek-v4.1-flash:1214",
@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 0,
       "calls_24h": 553,
-      "calls_60m": 21,
+      "calls_60m": 14,
       "errors_60m": 0,
       "last_call_at": "2026-12-18T06:01:08.459Z",
       "last_model": "kimi-k2.7-code",
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-18T06:30:33.448Z"
+  "produced_at": "2026-12-18T06:35:21.908Z"
 }
