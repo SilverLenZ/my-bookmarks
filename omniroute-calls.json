@@ -10,11 +10,11 @@
       "provider": "ollama-cloud"
     },
     "thoth-main": {
-      "calls_15m": 87,
-      "calls_24h": 250,
-      "calls_60m": 140,
+      "calls_15m": 130,
+      "calls_24h": 294,
+      "calls_60m": 184,
       "errors_60m": 0,
-      "last_call_at": "2026-12-19T10:15:13.057Z",
+      "last_call_at": "2026-12-19T10:18:42.988Z",
       "last_model": "kimi-k2.7-code",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-19T10:20:01.537Z"
+  "produced_at": "2026-12-19T10:20:09.463Z"
 }
