@@ -21,12 +21,12 @@
     "zumbrel-main": {
       "calls_15m": 13,
       "calls_24h": 563,
-      "calls_60m": 186,
+      "calls_60m": 135,
       "errors_60m": 2,
       "last_call_at": "2026-12-20T19:13:38.359Z",
       "last_model": "gpt-6-luna",
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-20T19:20:21.900Z"
+  "produced_at": "2026-12-20T19:25:01.358Z"
 }
