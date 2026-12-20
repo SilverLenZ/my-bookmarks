@@ -10,13 +10,13 @@
       "provider": "ollama-cloud"
     },
     "thoth-main": {
-      "calls_15m": 0,
-      "calls_24h": 263,
-      "calls_60m": 0,
+      "calls_15m": 7,
+      "calls_24h": 218,
+      "calls_60m": 7,
       "errors_60m": 0,
-      "last_call_at": "2026-12-19T22:46:27.050Z",
-      "last_model": "kimi-k2.7-code",
-      "provider": "ollama-cloud"
+      "last_call_at": "2026-12-20T10:09:06.748Z",
+      "last_model": "deepseek/deepseek-v4.1-flash-1214-free",
+      "provider": "orcarouter"
     },
     "zumbrel-main": {
       "calls_15m": 0,
@@ -28,5 +28,5 @@
       "provider": "ollama-cloud"
     }
   },
-  "produced_at": "2026-12-20T10:10:04.644Z"
+  "produced_at": "2026-12-20T10:10:21.926Z"
 }
