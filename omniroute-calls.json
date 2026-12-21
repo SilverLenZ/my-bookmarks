@@ -19,14 +19,14 @@
       "provider": "codex"
     },
     "zumbrel-main": {
-      "calls_15m": 0,
-      "calls_24h": 529,
-      "calls_60m": 17,
+      "calls_15m": 8,
+      "calls_24h": 537,
+      "calls_60m": 25,
       "errors_60m": 0,
-      "last_call_at": "2026-12-21T12:22:19.162Z",
+      "last_call_at": "2026-12-21T13:01:35.597Z",
       "last_model": "gpt-6-luna",
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-21T13:05:11.891Z"
+  "produced_at": "2026-12-21T13:05:17.799Z"
 }
