@@ -10,11 +10,11 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 14,
-      "calls_24h": 169,
-      "calls_60m": 52,
-      "errors_60m": 48,
-      "last_call_at": "2026-12-22T02:13:27.649Z",
+      "calls_15m": 15,
+      "calls_24h": 174,
+      "calls_60m": 53,
+      "errors_60m": 44,
+      "last_call_at": "2026-12-22T02:19:58.890Z",
       "last_model": "deepseek/deepseek-v4.1-flash-1214-free",
       "provider": "orcarouter"
     },
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-22T02:15:14.174Z"
+  "produced_at": "2026-12-22T02:20:11.911Z"
 }
