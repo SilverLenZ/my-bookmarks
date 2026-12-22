@@ -10,13 +10,13 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 24,
-      "calls_24h": 207,
-      "calls_60m": 66,
-      "errors_60m": 41,
-      "last_call_at": "2026-12-22T02:44:42.857Z",
-      "last_model": "thoth-main",
-      "provider": "thoth-main"
+      "calls_15m": 20,
+      "calls_24h": 209,
+      "calls_60m": 62,
+      "errors_60m": 35,
+      "last_call_at": "2026-12-22T02:48:24.971Z",
+      "last_model": "deepseek-v4.1-flash:1214",
+      "provider": "ollama-cloud"
     },
     "zumbrel-main": {
       "calls_15m": 3,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-22T02:45:21.898Z"
+  "produced_at": "2026-12-22T02:50:17.032Z"
 }
