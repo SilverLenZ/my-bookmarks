@@ -11,10 +11,10 @@
     },
     "thoth-main": {
       "calls_15m": 14,
-      "calls_24h": 94,
-      "calls_60m": 35,
-      "errors_60m": 34,
-      "last_call_at": "2026-12-22T00:49:32.107Z",
+      "calls_24h": 98,
+      "calls_60m": 39,
+      "errors_60m": 38,
+      "last_call_at": "2026-12-22T00:53:32.468Z",
       "last_model": "thoth-main",
       "provider": "thoth-main"
     },
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-22T00:50:11.904Z"
+  "produced_at": "2026-12-22T00:55:16.182Z"
 }
