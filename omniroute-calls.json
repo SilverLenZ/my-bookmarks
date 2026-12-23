@@ -3,16 +3,16 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 195,
-      "calls_60m": 3,
+      "calls_60m": 2,
       "errors_60m": 0,
       "last_call_at": "2026-12-23T13:36:17.230Z",
       "last_model": "gpt-6.1-sol",
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 3,
+      "calls_15m": 0,
       "calls_24h": 211,
-      "calls_60m": 139,
+      "calls_60m": 133,
       "errors_60m": 0,
       "last_call_at": "2026-12-23T13:48:23.041Z",
       "last_model": "deepseek-v4.1-flash:1214",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-23T14:05:08.623Z"
+  "produced_at": "2026-12-23T14:05:15.905Z"
 }
