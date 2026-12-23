@@ -3,14 +3,14 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 40,
-      "calls_60m": 8,
+      "calls_60m": 7,
       "errors_60m": 0,
       "last_call_at": "2026-12-23T22:07:33.007Z",
       "last_model": "gpt-6.1-sol",
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 23,
+      "calls_15m": 0,
       "calls_24h": 560,
       "calls_60m": 200,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-23T22:50:21.913Z"
+  "produced_at": "2026-12-23T22:55:11.912Z"
 }
