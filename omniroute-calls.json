@@ -5,16 +5,16 @@
       "calls_24h": 40,
       "calls_60m": 8,
       "errors_60m": 0,
-      "last_call_at": "2026-12-23T21:57:39.222Z",
+      "last_call_at": "2026-12-23T22:07:33.007Z",
       "last_model": "gpt-6.1-sol",
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 51,
-      "calls_24h": 411,
-      "calls_60m": 60,
+      "calls_15m": 91,
+      "calls_24h": 451,
+      "calls_60m": 100,
       "errors_60m": 0,
-      "last_call_at": "2026-12-23T22:04:58.356Z",
+      "last_call_at": "2026-12-23T22:08:39.270Z",
       "last_model": "deepseek-v4.1-flash:1214",
       "provider": "ollama-cloud"
     },
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-23T22:10:03.701Z"
+  "produced_at": "2026-12-23T22:10:08.317Z"
 }
