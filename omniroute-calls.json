@@ -1,11 +1,11 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
-      "calls_24h": 190,
+      "calls_15m": 1,
+      "calls_24h": 191,
       "calls_60m": 1,
       "errors_60m": 0,
-      "last_call_at": "2026-12-23T11:07:33.983Z",
+      "last_call_at": "2026-12-23T12:07:33.905Z",
       "last_model": "gpt-6.1-sol",
       "provider": "codex"
     },
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-23T12:10:18.755Z"
+  "produced_at": "2026-12-23T12:10:21.888Z"
 }
