@@ -1,19 +1,19 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
+      "calls_15m": 1,
       "calls_24h": 34,
       "calls_60m": 1,
       "errors_60m": 0,
-      "last_call_at": "2026-12-24T10:07:22.390Z",
+      "last_call_at": "2026-12-24T11:07:34.400Z",
       "last_model": "grok-4.7",
       "provider": "grok-cli"
     },
     "thoth-main": {
       "calls_15m": 0,
       "calls_24h": 850,
-      "calls_60m": 10,
-      "errors_60m": 2,
+      "calls_60m": 5,
+      "errors_60m": 0,
       "last_call_at": "2026-12-24T10:11:13.584Z",
       "last_model": "grok-4.7",
       "provider": "grok-cli"
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T11:05:15.227Z"
+  "produced_at": "2026-12-24T11:10:19.115Z"
 }
