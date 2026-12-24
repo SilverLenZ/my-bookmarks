@@ -2,7 +2,7 @@
   "combos": {
     "maat-main": {
       "calls_15m": 0,
-      "calls_24h": 36,
+      "calls_24h": 35,
       "calls_60m": 1,
       "errors_60m": 0,
       "last_call_at": "2026-12-24T05:07:27.499Z",
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T06:00:18.800Z"
+  "produced_at": "2026-12-24T06:05:11.880Z"
 }
