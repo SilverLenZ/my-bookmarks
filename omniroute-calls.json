@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 39,
-      "calls_60m": 9,
+      "calls_60m": 1,
       "errors_60m": 0,
       "last_call_at": "2026-12-24T15:07:47.576Z",
       "last_model": "grok-4.7",
@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 17,
       "calls_24h": 790,
-      "calls_60m": 50,
+      "calls_60m": 42,
       "errors_60m": 0,
       "last_call_at": "2026-12-24T15:38:28.390Z",
       "last_model": "grok-4.7",
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T15:40:48.969Z"
+  "produced_at": "2026-12-24T15:45:01.951Z"
 }
