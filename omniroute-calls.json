@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 0,
       "calls_24h": 742,
-      "calls_60m": 195,
+      "calls_60m": 169,
       "errors_60m": 0,
       "last_call_at": "2026-12-24T00:33:01.941Z",
       "last_model": "deepseek-v4.1-flash:1214",
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T00:55:28.786Z"
+  "produced_at": "2026-12-24T01:00:19.792Z"
 }
