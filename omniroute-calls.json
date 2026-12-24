@@ -10,13 +10,13 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 0,
-      "calls_24h": 742,
-      "calls_60m": 169,
+      "calls_15m": 20,
+      "calls_24h": 762,
+      "calls_60m": 146,
       "errors_60m": 0,
-      "last_call_at": "2026-12-24T00:33:01.941Z",
-      "last_model": "deepseek-v4.1-flash:1214",
-      "provider": "ollama-cloud"
+      "last_call_at": "2026-12-24T01:04:58.957Z",
+      "last_model": "grok-4.7",
+      "provider": "grok-cli"
     },
     "zumbrel-main": {
       "calls_15m": 15,
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T01:05:08.650Z"
+  "produced_at": "2026-12-24T01:05:21.919Z"
 }
