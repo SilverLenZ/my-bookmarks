@@ -10,13 +10,13 @@
       "provider": "grok-cli"
     },
     "thoth-main": {
-      "calls_15m": 11,
-      "calls_24h": 700,
-      "calls_60m": 38,
-      "errors_60m": 23,
-      "last_call_at": "2026-12-24T22:27:23.159Z",
-      "last_model": "thoth-main",
-      "provider": "thoth-main"
+      "calls_15m": 16,
+      "calls_24h": 678,
+      "calls_60m": 40,
+      "errors_60m": 25,
+      "last_call_at": "2026-12-24T22:34:18.950Z",
+      "last_model": "grok-4.7",
+      "provider": "grok-cli"
     },
     "zumbrel-main": {
       "calls_15m": 0,
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T22:30:18.787Z"
+  "produced_at": "2026-12-24T22:35:08.565Z"
 }
