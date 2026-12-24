@@ -19,7 +19,7 @@
       "provider": "grok-cli"
     },
     "zumbrel-main": {
-      "calls_15m": 9,
+      "calls_15m": 0,
       "calls_24h": 127,
       "calls_60m": 9,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T03:15:21.886Z"
+  "produced_at": "2026-12-24T03:15:48.946Z"
 }
