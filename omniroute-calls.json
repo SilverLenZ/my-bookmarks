@@ -12,8 +12,8 @@
     "thoth-main": {
       "calls_15m": 0,
       "calls_24h": 655,
-      "calls_60m": 10,
-      "errors_60m": 9,
+      "calls_60m": 7,
+      "errors_60m": 7,
       "last_call_at": "2026-12-24T22:34:18.950Z",
       "last_model": "grok-4.7",
       "provider": "grok-cli"
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T23:25:28.786Z"
+  "produced_at": "2026-12-24T23:30:11.904Z"
 }
