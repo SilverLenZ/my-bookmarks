@@ -21,12 +21,12 @@
     "zumbrel-main": {
       "calls_15m": 0,
       "calls_24h": 155,
-      "calls_60m": 4,
+      "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-24T10:10:00.550Z",
       "last_model": "grok-4.7",
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-24T11:10:19.115Z"
+  "produced_at": "2026-12-24T11:10:33.818Z"
 }
