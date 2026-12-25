@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 49,
-      "calls_60m": 7,
+      "calls_60m": 4,
       "errors_60m": 0,
       "last_call_at": "2026-12-25T11:07:57.908Z",
       "last_model": "grok-4.7",
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-25T11:25:28.999Z"
+  "produced_at": "2026-12-25T11:30:17.973Z"
 }
