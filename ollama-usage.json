@@ -1,6 +1,6 @@
 {
   "paid": {"metrics": [{"label": "Session limit","used_pct": 7.8},{"label": "Weekly limit","used_pct": 23}],"checked_at": "2026-11-05T02:39:07Z","status": "ok"},
   "free": {"metrics": [{"label": "Monthly limit","used_pct": 88.3}],"checked_at": "2026-11-05T02:39:07Z","status": "ok"},
-  "chatgpt": {"metrics": [{"label": "5-hour limit","used_pct": 0},{"label": "Weekly limit","used_pct": 22}],"checked_at": "2026-12-25T09:46:45Z","status": "ok","scope": "Shared across all of ChatGPT and Codex."},
+  "chatgpt": {"metrics": [{"label": "5-hour limit","used_pct": 0},{"label": "Weekly limit","used_pct": 22}],"checked_at": "2026-12-25T10:46:46Z","status": "ok","scope": "Shared across all of ChatGPT and Codex."},
   "grok": {"metrics": [{"label": "Weekly limit","used_pct": 73},{"label": "Bot weekly limit","used_pct": 16}],"checked_at": "2026-11-07T18:45:14Z","status": "ok"}
 }
