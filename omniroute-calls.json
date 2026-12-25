@@ -19,7 +19,7 @@
       "provider": "thoth-main"
     },
     "zumbrel-main": {
-      "calls_15m": 3,
+      "calls_15m": 1,
       "calls_24h": 36,
       "calls_60m": 10,
       "errors_60m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-25T14:10:48.852Z"
+  "produced_at": "2026-12-25T14:15:08.510Z"
 }
