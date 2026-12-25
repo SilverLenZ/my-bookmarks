@@ -3,7 +3,7 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 74,
-      "calls_60m": 22,
+      "calls_60m": 7,
       "errors_60m": 0,
       "last_call_at": "2026-12-25T16:07:28.875Z",
       "last_model": "gpt-6.1-sol",
@@ -12,7 +12,7 @@
     "thoth-main": {
       "calls_15m": 6,
       "calls_24h": 331,
-      "calls_60m": 44,
+      "calls_60m": 33,
       "errors_60m": 10,
       "last_call_at": "2026-12-25T16:30:43.986Z",
       "last_model": "grok-4.7",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-25T16:35:18.797Z"
+  "produced_at": "2026-12-25T16:40:11.893Z"
 }
