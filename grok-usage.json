@@ -1,7 +1,7 @@
 {
   "grok": {
     "status": "ok",
-    "checked_at": "2026-12-25T10:21:15Z",
+    "checked_at": "2026-12-25T11:21:22Z",
     "metrics": [
       { "label": "Weekly limit", "used_pct": 11 }
     ]
