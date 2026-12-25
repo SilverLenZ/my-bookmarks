@@ -11,7 +11,7 @@
     },
     "thoth-main": {
       "calls_15m": 0,
-      "calls_24h": 300,
+      "calls_24h": 296,
       "calls_60m": 0,
       "errors_60m": 0,
       "last_call_at": "2026-12-25T16:30:43.986Z",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-25T17:40:11.882Z"
+  "produced_at": "2026-12-25T17:45:12.138Z"
 }
