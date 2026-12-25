@@ -19,14 +19,14 @@
       "provider": "grok-cli"
     },
     "zumbrel-main": {
-      "calls_15m": 3,
-      "calls_24h": 67,
-      "calls_60m": 3,
+      "calls_15m": 11,
+      "calls_24h": 75,
+      "calls_60m": 11,
       "errors_60m": 0,
-      "last_call_at": "2026-12-25T17:30:27.210Z",
+      "last_call_at": "2026-12-25T17:30:52.932Z",
       "last_model": "gpt-6-luna",
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-25T17:35:19.862Z"
+  "produced_at": "2026-12-25T17:35:48.938Z"
 }
