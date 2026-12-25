@@ -19,14 +19,14 @@
       "provider": "thoth-main"
     },
     "zumbrel-main": {
-      "calls_15m": 1,
-      "calls_24h": 74,
-      "calls_60m": 1,
+      "calls_15m": 4,
+      "calls_24h": 77,
+      "calls_60m": 4,
       "errors_60m": 0,
-      "last_call_at": "2026-12-25T04:45:27.707Z",
+      "last_call_at": "2026-12-25T04:45:30.891Z",
       "last_model": "grok-4.7",
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-25T04:50:14.140Z"
+  "produced_at": "2026-12-25T04:50:48.927Z"
 }
