@@ -3,20 +3,20 @@
     "maat-main": {
       "calls_15m": 0,
       "calls_24h": 74,
-      "calls_60m": 29,
+      "calls_60m": 22,
       "errors_60m": 0,
       "last_call_at": "2026-12-25T16:07:28.875Z",
       "last_model": "gpt-6.1-sol",
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 11,
-      "calls_24h": 337,
+      "calls_15m": 6,
+      "calls_24h": 331,
       "calls_60m": 44,
       "errors_60m": 10,
-      "last_call_at": "2026-12-25T16:27:53.177Z",
-      "last_model": "thoth-main",
-      "provider": "thoth-main"
+      "last_call_at": "2026-12-25T16:30:43.986Z",
+      "last_model": "grok-4.7",
+      "provider": "grok-cli"
     },
     "zumbrel-main": {
       "calls_15m": 0,
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-25T16:30:48.955Z"
+  "produced_at": "2026-12-25T16:35:11.892Z"
 }
