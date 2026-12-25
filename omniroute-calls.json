@@ -10,9 +10,9 @@
       "provider": "codex"
     },
     "thoth-main": {
-      "calls_15m": 2,
-      "calls_24h": 322,
-      "calls_60m": 27,
+      "calls_15m": 0,
+      "calls_24h": 317,
+      "calls_60m": 22,
       "errors_60m": 10,
       "last_call_at": "2026-12-25T16:30:43.986Z",
       "last_model": "grok-4.7",
@@ -28,5 +28,5 @@
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-25T16:45:11.905Z"
+  "produced_at": "2026-12-25T16:50:11.886Z"
 }
