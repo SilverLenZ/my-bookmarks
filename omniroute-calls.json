@@ -19,14 +19,14 @@
       "provider": "thoth-main"
     },
     "zumbrel-main": {
-      "calls_15m": 0,
-      "calls_24h": 33,
-      "calls_60m": 7,
+      "calls_15m": 2,
+      "calls_24h": 35,
+      "calls_60m": 9,
       "errors_60m": 0,
-      "last_call_at": "2026-12-25T13:15:38.647Z",
+      "last_call_at": "2026-12-25T13:59:58.476Z",
       "last_model": "gpt-6-luna",
       "provider": "codex"
     }
   },
-  "produced_at": "2026-12-25T14:00:01.057Z"
+  "produced_at": "2026-12-25T14:00:03.828Z"
 }
