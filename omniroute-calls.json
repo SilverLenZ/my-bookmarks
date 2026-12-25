@@ -1,11 +1,11 @@
 {
   "combos": {
     "maat-main": {
-      "calls_15m": 0,
+      "calls_15m": 1,
       "calls_24h": 42,
       "calls_60m": 1,
       "errors_60m": 0,
-      "last_call_at": "2026-12-25T04:07:48.333Z",
+      "last_call_at": "2026-12-25T05:07:45.739Z",
       "last_model": "grok-4.7",
       "provider": "grok-cli"
     },
@@ -28,5 +28,5 @@
       "provider": "grok-cli"
     }
   },
-  "produced_at": "2026-12-25T05:05:48.961Z"
+  "produced_at": "2026-12-25T05:10:11.876Z"
 }
